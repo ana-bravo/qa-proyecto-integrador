@@ -1,0 +1,8 @@
+PU-EMAIL-01 - Validación de email exitoso
+Comprobar que email es obligatorio y con formato válido
+
+PU-EMAIL-02 - Error por email vacío
+Validar que email es obligatorio y no permite login estando vacío
+
+PU-EMAIL-03 - Error por email con formato inválido
+Comprobar que email debe tener formato válido
