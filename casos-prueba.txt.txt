@@ -27,3 +27,9 @@ Validar que el sistema permite registrar un usuario con datos válidos y recibir
 
 UAT-REG-02 - Usuario puede iniciar sesión
 Verificar que el usuario registrado puede entrar
+
+SMK-01 - Acceso al sitio
+Verificar que el sitio cargue correctamente
+
+SMK-02- Login rápido
+Verificar que el usuario puede iniciar sesión
