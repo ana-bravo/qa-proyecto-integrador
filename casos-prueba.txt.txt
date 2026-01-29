@@ -69,3 +69,6 @@ Observar si el usuario puede completar el form sin ayuda
 
 USA-02 - Encuentra el botón Submit
 Ver si el usuario encuentra cómo enviar
+
+SEC-01 - Campos vacíos
+Probar login sin datos
