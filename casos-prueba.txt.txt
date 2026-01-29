@@ -13,3 +13,11 @@ Verificar que las pantallas de login y perfil se conectan bien
 PI-LOGIN-02 - Login y acceso al carrito exitoso
 Verificar que las pantallas de login y carrito se conectan bien
 
+PS-01 - Registro y login exitoso
+Validar que el sistema permite el registro de un usuario y su login
+
+PS-02 - Agregar productos al carrito
+Validar agregar productos al carrito
+
+PS-03 - Finalizar compra
+Validar compra completa
