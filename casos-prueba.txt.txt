@@ -33,3 +33,9 @@ Verificar que el sitio cargue correctamente
 
 SMK-02- Login rápido
 Verificar que el usuario puede iniciar sesión
+
+SAN-01 - Acceso a recuperar contraseña
+Comprobar que se puede recuperar contraseña
+
+SAN-02 - Envío de email de recuperación
+Validar que se envía email
