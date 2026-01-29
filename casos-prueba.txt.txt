@@ -21,3 +21,9 @@ Validar agregar productos al carrito
 
 PS-03 - Finalizar compra
 Validar compra completa
+
+UAT-REG-01 - Registro con confirmación
+Validar que el sistema permite registrar un usuario con datos válidos y recibir notificación de registro en el correo
+
+UAT-REG-02 - Usuario puede iniciar sesión
+Verificar que el usuario registrado puede entrar
