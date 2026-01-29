@@ -63,3 +63,9 @@ Verificar que el sistema cuente los intentos fallidos
 
 CBlanca-02 - Validar bloqueo de usuario
 Verificar que el sistema bloquee la cuenta tras varios intentos fallidos
+
+USA-01 - Usuario entiende el formulario
+Observar si el usuario puede completar el form sin ayuda
+
+USA-02 - Encuentra el botón Submit
+Ver si el usuario encuentra cómo enviar
