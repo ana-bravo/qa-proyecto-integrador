@@ -6,3 +6,10 @@ Validar que email es obligatorio y no permite login estando vacío
 
 PU-EMAIL-03 - Error por email con formato inválido
 Comprobar que email debe tener formato válido
+
+PI-LOGIN-01 - Login y acceso al perfil exitoso
+Verificar que las pantallas de login y perfil se conectan bien
+
+PI-LOGIN-02 - Login y acceso al carrito exitoso
+Verificar que las pantallas de login y carrito se conectan bien
+
