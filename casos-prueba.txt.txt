@@ -39,3 +39,9 @@ Comprobar que se puede recuperar contraseña
 
 SAN-02 - Envío de email de recuperación
 Validar que se envía email
+
+Regresion-01 - Login, logout y votación
+Validar que las funciones de login, logout y votación están funcionando
+
+Regresion-02 - Login, logout y votación luego del cambio
+Validar que las funciones de login, logout y votación están funcionando
