@@ -45,3 +45,21 @@ Validar que las funciones de login, logout y votación están funcionando
 
 Regresion-02 - Login, logout y votación luego del cambio
 Validar que las funciones de login, logout y votación están funcionando
+
+CNegra-01 - Login exitoso con credenciales válidas
+Validar login que el sistema permite el login del usuario con credenciales válidas
+
+CNegra-02 - Error login con credenciales inválidas
+Validar login que el sistema permite el login del usuario con credenciales inválidas
+
+CGris-01 - Bloqueo tras 3 intentos
+Validar bloqueo después de 3 intentos fallidos
+
+CGris-02 - Intento después de bloqueo
+Validar que no se permite login tras bloqueo
+
+CBlanca-01 - Validar contador de intentos de login
+Verificar que el sistema cuente los intentos fallidos
+
+CBlanca-02 - Validar bloqueo de usuario
+Verificar que el sistema bloquee la cuenta tras varios intentos fallidos
